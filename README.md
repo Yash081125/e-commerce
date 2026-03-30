@@ -105,8 +105,8 @@ This project is licensed under the [MIT License](./LICENSE).
 
 ## 👨‍💻 Author
 
-**Hrutav Modha**
-(_modhahrutav@gmail.com_)
+**K.Yashwanth**
+(_yashwanth081125@gmail.com_)
 
 ## 🤝 Contributions
 
